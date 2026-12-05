@@ -2,7 +2,7 @@
 - 👀 I’m interested in machine learning, ai, data viz, bi and used to tinker with crypto.
 - 🌱 I’m currently working with python, php, java, javscript, sql and tinker with a few other technologies.
 - 💞️ I’m currently working on my private quant trading system.
-- 💞️ Another proect of mine is the site: https://centralize.biz
+- 💞️ Another project of mine is the site: https://centralize.biz
 - 📫 How to reach me mz@mzlabs.llc
 
 <!---
