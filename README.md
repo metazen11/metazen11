@@ -3,7 +3,7 @@
 - 🌱 I’m currently working with python, php, java, javscript, sql and tinker with a few other technologies.
 - 💞️ I’m currently working on my private quant trading system.
 - 💞️ Another proect of mine is the site: https://centralize.biz
-- 📫 How to reach me metazen@artofmetazen.com
+- 📫 How to reach me mz@mzlabs.llc
 
 <!---
 metazen11/metazen11 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
